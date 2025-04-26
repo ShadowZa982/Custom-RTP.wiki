@@ -3,7 +3,7 @@ Chào mừng đến với Wiki **CustomRTP** của [CustomRTP](https://github.co
 Wiki này sẽ hướng dẫn cách thiết lập [CustomRTP](https://github.com/ShadowZa982/Custom-RTP)
 
 # Cấu hình tập tin
-- Config: Tìm hiểu tệp cấu hình.
+- [Config](https://github.com/ShadowZa982/Custom-RTP/wiki/Config): Tìm hiểu tệp cấu hình.
 - World: Tuỳ chỉnh các thế giới được chỉ định để dịch chuyển.
 - Gui: Tuỳ chỉnh gui theo ý thích.
 
