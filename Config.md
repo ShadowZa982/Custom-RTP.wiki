@@ -1,8 +1,8 @@
 Tệp cấu hình chính, các tính năng tuỳ chỉnh và cấu hình các tham số rtp.
 
 # Tóm tắt
-- Ngôn ngữ tệp tin
-- Cài đặt
+- [Ngôn ngữ tệp tin](https://github.com/ShadowZa982/Custom-RTP/wiki/Config#ng%C3%B4n-ng%E1%BB%AF-h%E1%BB%87-th%E1%BB%91ng)
+- [Cài đặt](https://github.com/ShadowZa982/Custom-RTP/wiki/Config#c%C3%A0i-%C4%91%E1%BA%B7t)
 - Mặc định
 - Thế giới tuỳ chỉnh
 - Gui chỉnh sửa
