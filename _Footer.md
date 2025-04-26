@@ -9,8 +9,8 @@ Trò chuyện với chúng tôi trên Discord Bạn có gợi ý gì không? Hã
   <b>Bạn có gợi ý gì không? Hãy đưa ra vấn đề!</b><br/>
   <a href="../../issues"><img src="https://img.shields.io/github/issues-raw/ShadowZa982/CustomRTP.svg?longCache=true&style=flat-square&label=Issues" alt="GitHub issues" /></a><br/>
   <br/>
-  <a href="https://www.spigotmc.org/resources/36081/">Cảm ơn bạn đã xem Wiki của CustomRTP!</a><br/>
+  <a href="https://www.spigotmc.org/resources/customs-rtp.124446/">Cảm ơn bạn đã xem Wiki của CustomRTP!</a><br/>
   <i><a>Wiki này có giúp ích cho bạn không? Hãy cho nó một <b>Ngôi sao</b> để tôi biết nó đang được sử dụng!</a></i><br/>
   <br/>
-  <b><i><a href="https://www.spigotmc.org/resources/authors/superronancraft.13025/">Kiểm tra các plugin khác của tôi!</a></i></b>
+  <b><i><a href="">Kiểm tra các plugin khác của tôi!</a></i></b>
 </p>
