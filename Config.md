@@ -21,15 +21,15 @@ Xem các plugin nào được hỗ trợ [tại đây](https://github.com/SuperR
    Số lần thử tối đa để tìm vị trí an toàn trước khi bỏ cuộc.
 Có thể gây ra sự cố về hiệu suất nếu đặt trên 100!
 Không thể tìm thấy vị trí hầu hết thời gian? Hãy thử tăng khu vực tìm kiếm và/hoặc đảm bảo có nhiều đất xung quanh khu vực tìm kiếm!
+   <pre>teleport:
+     max_tries: 20 # Số lần thử tìm vị trí nếu trong số lần đó không tìm được vị trí sẽ báo lỗi ( mặc định là 20/ lần tìm )
+</pre>
 
 - Thời gian hồi chiêu
-Khoảng thời gian (tính bằng giây) mà người không có quyền 'betterrtp.bypass.cooldown' phải đợi trước khi rtp tiếp.
-PerWorldThiết lập này cho phép mỗi thế giới có thời gian hồi chiêu và người chơi có thể rtp ngay lập tức sau khi rtp vào thế giới khác, thay vì phải đợi thời gian hồi chiêu gần đây nhất.
-    <pre>Cooldown:
-      Enabled: true
-      LockAfter: 0 #Lock the player in infinite cooldown after X rtp's
-      Time: 60 #In seconds
-      PerWorld: false #Cooldowns handled only for each world? If disabled, player cannot rtp in another world until cooldown has passed
+Khoảng thời gian (tính bằng giây) phải đợi trước khi rtp tiếp.
+    <pre>teleport:
+     countdown: 5  # Thời gian đếm ngược (giây)
+     
 </pre>
 <div class="zeroclipboard-container position-absolute right-0 top-0">
     <clipboard-copy aria-label="Copy" class="ClipboardButton btn js-clipboard-copy m-2 p-0" data-copy-feedback="Copied!" data-tooltip-direction="w" value="    Cooldown:
